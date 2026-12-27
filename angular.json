@@ -1,0 +1,16 @@
+{"version":1,"projects":{"aurvex":{"projectType":"application","root":"","sourceRoot":"src","prefix":"app","architect":{
+"build":{"builder":"@angular/build:application","options":{"browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.json","styles":["src/styles.css"],"assets":[{"glob":"**/*","input":"public"}],"outputPath":"dist/aurvex"},
+"configurations":{"production":{"outputHashing":"all"},"development":{"optimization":false,"sourceMap":true}},"defaultConfiguration":"production"},
+"serve": {
+  "builder": "@angular/build:dev-server",
+  "options": {
+    "buildTarget": "aurvex:build:development"
+  }
+}
+}
+}
+},
+"cli": {
+"analytics": "ff16167c-2a19-4b8e-845c-5252e66340c0"
+}
+}
